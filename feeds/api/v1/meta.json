@@ -1,14 +1,14 @@
 {
   "schema_version": "1",
-  "generated": "2026-12-07T15:12:47.440680+00:00",
-  "total_apps": 4601,
+  "generated": "2026-12-08T15:27:33.242617+00:00",
+  "total_apps": 4605,
   "by_service": {
-    "entra": 4595,
+    "entra": 4599,
     "github": 4,
     "google": 2
   },
   "by_category": {
-    "compliance": 4507,
+    "compliance": 4511,
     "risky": 30,
     "malicious": 64
   },

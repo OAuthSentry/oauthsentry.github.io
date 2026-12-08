@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T15:12:46.764800+00:00",
-  "count": 4601,
+  "generated": "2026-12-08T15:27:32.771893+00:00",
+  "count": 4605,
   "items": [
     {
       "appname": "",
@@ -2543,6 +2543,16 @@
       "_provenance": "entra_compliance_fill_merill"
     },
     {
+      "appname": "Azure AKS Compute Sandbox Groups",
+      "appid": "1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6",
+      "metadata_category": "compliance",
+      "metadata_severity": "info",
+      "metadata_comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
+      "metadata_reference": "https://github.com/merill/microsoft-info",
+      "service": "entra",
+      "_provenance": "entra_compliance_fill_merill"
+    },
+    {
       "appname": "Azure Analysis Services",
       "appid": "4ac7d521-0382-477b-b0f8-7e1d95f85ca2",
       "metadata_category": "compliance",
@@ -3215,6 +3225,16 @@
     {
       "appname": "Azure DevOps Administrator",
       "appid": "e3973bdf-4987-49ae-837a-ba8e231c7286",
+      "metadata_category": "compliance",
+      "metadata_severity": "info",
+      "metadata_comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
+      "metadata_reference": "https://github.com/merill/microsoft-info",
+      "service": "entra",
+      "_provenance": "entra_compliance_fill_merill"
+    },
+    {
+      "appname": "Azure DevOps MCP",
+      "appid": "2a72489c-aab2-4b65-b93a-a91edccf33b8",
       "metadata_category": "compliance",
       "metadata_severity": "info",
       "metadata_comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
@@ -3945,6 +3965,16 @@
     {
       "appname": "Azure Machine Learning Workbench web app",
       "appid": "d7304df8-741f-47d3-9bc2-df0e24e2071f",
+      "metadata_category": "compliance",
+      "metadata_severity": "info",
+      "metadata_comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
+      "metadata_reference": "https://github.com/merill/microsoft-info",
+      "service": "entra",
+      "_provenance": "entra_compliance_fill_merill"
+    },
+    {
+      "appname": "Azure Managed Grafana sign-in app",
+      "appid": "6f2d169c-08f3-4a4c-a982-bcaf2d038c45",
       "metadata_category": "compliance",
       "metadata_severity": "info",
       "metadata_comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
@@ -7058,6 +7088,16 @@
       "metadata_category": "compliance",
       "metadata_severity": "info",
       "metadata_comment": "Microsoft first-party app (owner tenant f8cdef31-a31e-4b4a-93e4-5f571e91255a; via merill/microsoft-info, source=Graph)",
+      "metadata_reference": "https://github.com/merill/microsoft-info",
+      "service": "entra",
+      "_provenance": "entra_compliance_fill_merill"
+    },
+    {
+      "appname": "CloudNativeTesting",
+      "appid": "847bd4c1-7486-4241-a783-f9bda69241c1",
+      "metadata_category": "compliance",
+      "metadata_severity": "info",
+      "metadata_comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
       "metadata_reference": "https://github.com/merill/microsoft-info",
       "service": "entra",
       "_provenance": "entra_compliance_fill_merill"

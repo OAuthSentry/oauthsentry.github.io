@@ -1777,6 +1777,13 @@
     "severity": "info",
     "ref_count": 1
   },
+  "1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6": {
+    "appname": "Azure AKS Compute Sandbox Groups",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
   "4ac7d521-0382-477b-b0f8-7e1d95f85ca2": {
     "appname": "Azure Analysis Services",
     "service": "entra",
@@ -2248,6 +2255,13 @@
   },
   "e3973bdf-4987-49ae-837a-ba8e231c7286": {
     "appname": "Azure DevOps Administrator",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
+  "2a72489c-aab2-4b65-b93a-a91edccf33b8": {
+    "appname": "Azure DevOps MCP",
     "service": "entra",
     "category": "compliance",
     "severity": "info",
@@ -2759,6 +2773,13 @@
   },
   "d7304df8-741f-47d3-9bc2-df0e24e2071f": {
     "appname": "Azure Machine Learning Workbench web app",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
+  "6f2d169c-08f3-4a4c-a982-bcaf2d038c45": {
+    "appname": "Azure Managed Grafana sign-in app",
     "service": "entra",
     "category": "compliance",
     "severity": "info",
@@ -4936,6 +4957,13 @@
   },
   "de247707-4e4a-47d6-89fd-3c632f870b34": {
     "appname": "CloudLicensingSystem",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
+  "847bd4c1-7486-4241-a783-f9bda69241c1": {
+    "appname": "CloudNativeTesting",
     "service": "entra",
     "category": "compliance",
     "severity": "info",

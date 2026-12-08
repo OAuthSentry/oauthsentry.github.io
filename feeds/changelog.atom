@@ -3,11 +3,91 @@
   <id>tag:oauthsentry.github.io,2026:changelog</id>
   <title>OAuthSentry catalog changelog</title>
   <subtitle>Adds, removes, category and severity changes across the OAuth app catalog</subtitle>
-  <updated>2026-11-24T14:49:56.952775+00:00</updated>
+  <updated>2026-12-08T15:27:33.273957+00:00</updated>
   <link rel="self"      href="https://oauthsentry.github.io/feeds/changelog.atom"/>
   <link rel="alternate" href="https://oauthsentry.github.io/" type="text/html"/>
   <author><name>OAuthSentry</name></author>
   <generator uri="https://oauthsentry.github.io">OAuthSentry build_feeds</generator>
+  <entry>
+    <id>tag:oauthsentry.github.io,2026:added:1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6:2026-12-08T15:27:33.273957+00:00</id>
+    <title>[added] entra / Azure AKS Compute Sandbox Groups</title>
+    <updated>2026-12-08T15:27:33.273957+00:00</updated>
+    <published>2026-12-08T15:27:33.273957+00:00</published>
+    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6.json"/>
+    <category term="added"/>
+    <category term="entra"/>
+    <category term="compliance"/>
+    <summary type="text">Added to compliance (info)</summary>
+    <content type="text">App: Azure AKS Compute Sandbox Groups
+App ID: 1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6
+Service: entra
+Category: compliance
+Severity: info
+Change: Added to compliance (info)
+Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6.json</content>
+    <author><name>OAuthSentry</name></author>
+  </entry>
+
+  <entry>
+    <id>tag:oauthsentry.github.io,2026:added:2a72489c-aab2-4b65-b93a-a91edccf33b8:2026-12-08T15:27:33.273957+00:00</id>
+    <title>[added] entra / Azure DevOps MCP</title>
+    <updated>2026-12-08T15:27:33.273957+00:00</updated>
+    <published>2026-12-08T15:27:33.273957+00:00</published>
+    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/2a72489c-aab2-4b65-b93a-a91edccf33b8.json"/>
+    <category term="added"/>
+    <category term="entra"/>
+    <category term="compliance"/>
+    <summary type="text">Added to compliance (info)</summary>
+    <content type="text">App: Azure DevOps MCP
+App ID: 2a72489c-aab2-4b65-b93a-a91edccf33b8
+Service: entra
+Category: compliance
+Severity: info
+Change: Added to compliance (info)
+Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/2a72489c-aab2-4b65-b93a-a91edccf33b8.json</content>
+    <author><name>OAuthSentry</name></author>
+  </entry>
+
+  <entry>
+    <id>tag:oauthsentry.github.io,2026:added:6f2d169c-08f3-4a4c-a982-bcaf2d038c45:2026-12-08T15:27:33.273957+00:00</id>
+    <title>[added] entra / Azure Managed Grafana sign-in app</title>
+    <updated>2026-12-08T15:27:33.273957+00:00</updated>
+    <published>2026-12-08T15:27:33.273957+00:00</published>
+    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/6f2d169c-08f3-4a4c-a982-bcaf2d038c45.json"/>
+    <category term="added"/>
+    <category term="entra"/>
+    <category term="compliance"/>
+    <summary type="text">Added to compliance (info)</summary>
+    <content type="text">App: Azure Managed Grafana sign-in app
+App ID: 6f2d169c-08f3-4a4c-a982-bcaf2d038c45
+Service: entra
+Category: compliance
+Severity: info
+Change: Added to compliance (info)
+Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/6f2d169c-08f3-4a4c-a982-bcaf2d038c45.json</content>
+    <author><name>OAuthSentry</name></author>
+  </entry>
+
+  <entry>
+    <id>tag:oauthsentry.github.io,2026:added:847bd4c1-7486-4241-a783-f9bda69241c1:2026-12-08T15:27:33.273957+00:00</id>
+    <title>[added] entra / CloudNativeTesting</title>
+    <updated>2026-12-08T15:27:33.273957+00:00</updated>
+    <published>2026-12-08T15:27:33.273957+00:00</published>
+    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/847bd4c1-7486-4241-a783-f9bda69241c1.json"/>
+    <category term="added"/>
+    <category term="entra"/>
+    <category term="compliance"/>
+    <summary type="text">Added to compliance (info)</summary>
+    <content type="text">App: CloudNativeTesting
+App ID: 847bd4c1-7486-4241-a783-f9bda69241c1
+Service: entra
+Category: compliance
+Severity: info
+Change: Added to compliance (info)
+Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/847bd4c1-7486-4241-a783-f9bda69241c1.json</content>
+    <author><name>OAuthSentry</name></author>
+  </entry>
+
   <entry>
     <id>tag:oauthsentry.github.io,2026:added:cb1d50fe-8ed0-4944-9e7d-5981aad3bc4b:2026-11-24T14:49:56.952775+00:00</id>
     <title>[added] entra / SyncFabric Workload Identity ISV Integration Client</title>
@@ -3925,86 +4005,6 @@ Category: compliance
 Severity: info
 Change: Added to compliance (info)
 Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/082f0a83-3be5-4ba1-904c-961cca79b387.json</content>
-    <author><name>OAuthSentry</name></author>
-  </entry>
-
-  <entry>
-    <id>tag:oauthsentry.github.io,2026:added:08432d1b-5911-483c-86df-7980af5cdee0:2026-04-28T16:33:38.232651+00:00</id>
-    <title>[added] entra / OrgContact.Read.All - Delegated</title>
-    <updated>2026-04-28T16:33:38.232651+00:00</updated>
-    <published>2026-04-28T16:33:38.232651+00:00</published>
-    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/08432d1b-5911-483c-86df-7980af5cdee0.json"/>
-    <category term="added"/>
-    <category term="entra"/>
-    <category term="compliance"/>
-    <summary type="text">Added to compliance (info)</summary>
-    <content type="text">App: OrgContact.Read.All - Delegated
-App ID: 08432d1b-5911-483c-86df-7980af5cdee0
-Service: entra
-Category: compliance
-Severity: info
-Change: Added to compliance (info)
-Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/08432d1b-5911-483c-86df-7980af5cdee0.json</content>
-    <author><name>OAuthSentry</name></author>
-  </entry>
-
-  <entry>
-    <id>tag:oauthsentry.github.io,2026:added:084747ad-b095-4a57-b41f-061d84d69f6f:2026-04-28T16:33:38.232651+00:00</id>
-    <title>[added] entra / Power Apps Portals Login Capacity Add-On</title>
-    <updated>2026-04-28T16:33:38.232651+00:00</updated>
-    <published>2026-04-28T16:33:38.232651+00:00</published>
-    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/084747ad-b095-4a57-b41f-061d84d69f6f.json"/>
-    <category term="added"/>
-    <category term="entra"/>
-    <category term="compliance"/>
-    <summary type="text">Added to compliance (info)</summary>
-    <content type="text">App: Power Apps Portals Login Capacity Add-On
-App ID: 084747ad-b095-4a57-b41f-061d84d69f6f
-Service: entra
-Category: compliance
-Severity: info
-Change: Added to compliance (info)
-Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/084747ad-b095-4a57-b41f-061d84d69f6f.json</content>
-    <author><name>OAuthSentry</name></author>
-  </entry>
-
-  <entry>
-    <id>tag:oauthsentry.github.io,2026:added:0850ebb5-64ee-4d3a-a3e1-5a97213653b5:2026-04-28T16:33:38.232651+00:00</id>
-    <title>[added] entra / Common Data Service for Remote Assist</title>
-    <updated>2026-04-28T16:33:38.232651+00:00</updated>
-    <published>2026-04-28T16:33:38.232651+00:00</published>
-    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/0850ebb5-64ee-4d3a-a3e1-5a97213653b5.json"/>
-    <category term="added"/>
-    <category term="entra"/>
-    <category term="compliance"/>
-    <summary type="text">Added to compliance (info)</summary>
-    <content type="text">App: Common Data Service for Remote Assist
-App ID: 0850ebb5-64ee-4d3a-a3e1-5a97213653b5
-Service: entra
-Category: compliance
-Severity: info
-Change: Added to compliance (info)
-Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/0850ebb5-64ee-4d3a-a3e1-5a97213653b5.json</content>
-    <author><name>OAuthSentry</name></author>
-  </entry>
-
-  <entry>
-    <id>tag:oauthsentry.github.io,2026:added:085ca537-6565-41c2-aca7-db852babc212:2026-04-28T16:33:38.232651+00:00</id>
-    <title>[added] entra / FileStorageContainer.Selected - Delegated</title>
-    <updated>2026-04-28T16:33:38.232651+00:00</updated>
-    <published>2026-04-28T16:33:38.232651+00:00</published>
-    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/085ca537-6565-41c2-aca7-db852babc212.json"/>
-    <category term="added"/>
-    <category term="entra"/>
-    <category term="compliance"/>
-    <summary type="text">Added to compliance (info)</summary>
-    <content type="text">App: FileStorageContainer.Selected - Delegated
-App ID: 085ca537-6565-41c2-aca7-db852babc212
-Service: entra
-Category: compliance
-Severity: info
-Change: Added to compliance (info)
-Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/085ca537-6565-41c2-aca7-db852babc212.json</content>
     <author><name>OAuthSentry</name></author>
   </entry>
 

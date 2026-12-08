@@ -1,0 +1,12 @@
+{
+  "appid": "847bd4c1-7486-4241-a783-f9bda69241c1",
+  "appname": "CloudNativeTesting",
+  "service": "entra",
+  "category": "compliance",
+  "severity": "info",
+  "comment": "Microsoft first-party app (owner tenant ; via merill/microsoft-info, source=EntraDocs)",
+  "references": [
+    "https://github.com/merill/microsoft-info"
+  ],
+  "slug": "847bd4c1-7486-4241-a783-f9bda69241c1"
+}
