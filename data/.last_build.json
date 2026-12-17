@@ -20369,6 +20369,13 @@
     "severity": "info",
     "ref_count": 1
   },
+  "61679b64-fdea-417b-8f2b-f5cd44307c31": {
+    "appname": "Partner Authorization",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
   "32597670-3e15-4def-8851-614ff48c1efa": {
     "appname": "Partner Center Container Registries AppId",
     "service": "entra",

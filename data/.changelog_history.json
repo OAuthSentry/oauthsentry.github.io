@@ -1,6 +1,16 @@
 [
   {
     "kind": "added",
+    "ts": "2026-12-17T10:56:09.260504+00:00",
+    "appid": "61679b64-fdea-417b-8f2b-f5cd44307c31",
+    "service": "entra",
+    "appname": "Partner Authorization",
+    "category": "compliance",
+    "severity": "info",
+    "summary": "Added to compliance (info)"
+  },
+  {
+    "kind": "added",
     "ts": "2026-12-08T15:27:33.273957+00:00",
     "appid": "1eeacc2b-ec4a-4b1e-977a-2b5fef2131c6",
     "service": "entra",
@@ -1985,16 +1995,6 @@
     "appid": "080a52fd-a7bc-431e-b54d-51f08f59db11",
     "service": "entra",
     "appname": "Purview/sit-defn-portugal-passport-number",
-    "category": "compliance",
-    "severity": "info",
-    "summary": "Added to compliance (info)"
-  },
-  {
-    "kind": "added",
-    "ts": "2026-04-28T16:33:38.232651+00:00",
-    "appid": "082f0a83-3be5-4ba1-904c-961cca79b387",
-    "service": "entra",
-    "appname": "Desktop Virtualization Contributor",
     "category": "compliance",
     "severity": "info",
     "summary": "Added to compliance (info)"
