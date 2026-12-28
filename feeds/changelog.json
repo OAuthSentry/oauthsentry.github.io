@@ -1,8 +1,18 @@
 {
   "feed": "OAuthSentry catalog changelog",
-  "generated": "2026-12-17T10:56:09.260504+00:00",
+  "generated": "2026-12-28T13:00:38.306742+00:00",
   "count": 200,
   "entries": [
+    {
+      "kind": "added",
+      "ts": "2026-12-28T13:00:38.306742+00:00",
+      "appid": "9b975845-388f-4429-889e-eab1ef63949c",
+      "service": "entra",
+      "appname": "Agent365Observability",
+      "category": "compliance",
+      "severity": "info",
+      "summary": "Added to compliance (info)"
+    },
     {
       "kind": "added",
       "ts": "2026-12-17T10:56:09.260504+00:00",
@@ -1989,16 +1999,6 @@
       "appid": "07f995eb-fc67-4522-ad66-2b8ca8ea3efd",
       "service": "entra",
       "appname": "RecordsManagement.Read.All - Delegated",
-      "category": "compliance",
-      "severity": "info",
-      "summary": "Added to compliance (info)"
-    },
-    {
-      "kind": "added",
-      "ts": "2026-04-28T16:33:38.232651+00:00",
-      "appid": "080a52fd-a7bc-431e-b54d-51f08f59db11",
-      "service": "entra",
-      "appname": "Purview/sit-defn-portugal-passport-number",
       "category": "compliance",
       "severity": "info",
       "summary": "Added to compliance (info)"

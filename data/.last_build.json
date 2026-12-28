@@ -475,6 +475,13 @@
     "severity": "info",
     "ref_count": 1
   },
+  "9b975845-388f-4429-889e-eab1ef63949c": {
+    "appname": "Agent365Observability",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
   "6b77f0a0-0d89-41cc-acd1-579c22c17a67": {
     "appname": "AgFood Platform Sensor Partner Contributor",
     "service": "entra",
