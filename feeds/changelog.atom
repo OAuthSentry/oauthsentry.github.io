@@ -3,11 +3,51 @@
   <id>tag:oauthsentry.github.io,2026:changelog</id>
   <title>OAuthSentry catalog changelog</title>
   <subtitle>Adds, removes, category and severity changes across the OAuth app catalog</subtitle>
-  <updated>2026-12-28T13:00:38.306742+00:00</updated>
+  <updated>2026-12-30T11:50:35.243742+00:00</updated>
   <link rel="self"      href="https://oauthsentry.github.io/feeds/changelog.atom"/>
   <link rel="alternate" href="https://oauthsentry.github.io/" type="text/html"/>
   <author><name>OAuthSentry</name></author>
   <generator uri="https://oauthsentry.github.io">OAuthSentry build_feeds</generator>
+  <entry>
+    <id>tag:oauthsentry.github.io,2026:added:5011132f-12d7-4327-bf50-7c522b0144dd:2026-12-30T11:50:35.243742+00:00</id>
+    <title>[added] entra / MDA AppG DCS</title>
+    <updated>2026-12-30T11:50:35.243742+00:00</updated>
+    <published>2026-12-30T11:50:35.243742+00:00</published>
+    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/5011132f-12d7-4327-bf50-7c522b0144dd.json"/>
+    <category term="added"/>
+    <category term="entra"/>
+    <category term="compliance"/>
+    <summary type="text">Added to compliance (info)</summary>
+    <content type="text">App: MDA AppG DCS
+App ID: 5011132f-12d7-4327-bf50-7c522b0144dd
+Service: entra
+Category: compliance
+Severity: info
+Change: Added to compliance (info)
+Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/5011132f-12d7-4327-bf50-7c522b0144dd.json</content>
+    <author><name>OAuthSentry</name></author>
+  </entry>
+
+  <entry>
+    <id>tag:oauthsentry.github.io,2026:added:66fa38d6-2d22-4532-b064-a0b0e39656f8:2026-12-30T11:50:35.243742+00:00</id>
+    <title>[added] entra / Intune Update Service</title>
+    <updated>2026-12-30T11:50:35.243742+00:00</updated>
+    <published>2026-12-30T11:50:35.243742+00:00</published>
+    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/66fa38d6-2d22-4532-b064-a0b0e39656f8.json"/>
+    <category term="added"/>
+    <category term="entra"/>
+    <category term="compliance"/>
+    <summary type="text">Added to compliance (info)</summary>
+    <content type="text">App: Intune Update Service
+App ID: 66fa38d6-2d22-4532-b064-a0b0e39656f8
+Service: entra
+Category: compliance
+Severity: info
+Change: Added to compliance (info)
+Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/66fa38d6-2d22-4532-b064-a0b0e39656f8.json</content>
+    <author><name>OAuthSentry</name></author>
+  </entry>
+
   <entry>
     <id>tag:oauthsentry.github.io,2026:added:9b975845-388f-4429-889e-eab1ef63949c:2026-12-28T13:00:38.306742+00:00</id>
     <title>[added] entra / Agent365Observability</title>
@@ -3965,46 +4005,6 @@ Category: compliance
 Severity: info
 Change: Added to compliance (info)
 Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/07a4098c-3f2d-427f-bfe2-5889ed75dd7b.json</content>
-    <author><name>OAuthSentry</name></author>
-  </entry>
-
-  <entry>
-    <id>tag:oauthsentry.github.io,2026:added:07a9f89c-6407-4594-9d56-621d5f1e358b:2026-04-28T16:33:38.232651+00:00</id>
-    <title>[added] entra / NXP Semiconductros FIDO2 Conformance Testing CTAP2 Authenticator</title>
-    <updated>2026-04-28T16:33:38.232651+00:00</updated>
-    <published>2026-04-28T16:33:38.232651+00:00</published>
-    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/07a9f89c-6407-4594-9d56-621d5f1e358b.json"/>
-    <category term="added"/>
-    <category term="entra"/>
-    <category term="compliance"/>
-    <summary type="text">Added to compliance (info)</summary>
-    <content type="text">App: NXP Semiconductros FIDO2 Conformance Testing CTAP2 Authenticator
-App ID: 07a9f89c-6407-4594-9d56-621d5f1e358b
-Service: entra
-Category: compliance
-Severity: info
-Change: Added to compliance (info)
-Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/07a9f89c-6407-4594-9d56-621d5f1e358b.json</content>
-    <author><name>OAuthSentry</name></author>
-  </entry>
-
-  <entry>
-    <id>tag:oauthsentry.github.io,2026:added:07f995eb-fc67-4522-ad66-2b8ca8ea3efd:2026-04-28T16:33:38.232651+00:00</id>
-    <title>[added] entra / RecordsManagement.Read.All - Delegated</title>
-    <updated>2026-04-28T16:33:38.232651+00:00</updated>
-    <published>2026-04-28T16:33:38.232651+00:00</published>
-    <link rel="alternate" href="https://oauthsentry.github.io/feeds/api/v1/apps/07f995eb-fc67-4522-ad66-2b8ca8ea3efd.json"/>
-    <category term="added"/>
-    <category term="entra"/>
-    <category term="compliance"/>
-    <summary type="text">Added to compliance (info)</summary>
-    <content type="text">App: RecordsManagement.Read.All - Delegated
-App ID: 07f995eb-fc67-4522-ad66-2b8ca8ea3efd
-Service: entra
-Category: compliance
-Severity: info
-Change: Added to compliance (info)
-Lookup: https://oauthsentry.github.io/feeds/api/v1/apps/07f995eb-fc67-4522-ad66-2b8ca8ea3efd.json</content>
     <author><name>OAuthSentry</name></author>
   </entry>
 

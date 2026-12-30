@@ -12340,6 +12340,13 @@
     "severity": "info",
     "ref_count": 1
   },
+  "66fa38d6-2d22-4532-b064-a0b0e39656f8": {
+    "appname": "Intune Update Service",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
   "2dc63b8a-df3d-448f-b683-8655877c9360": {
     "appname": "INTUNE_1",
     "service": "entra",
@@ -13560,6 +13567,13 @@
   },
   "c46c42af-d654-4385-8c85-29a84f3dfb22": {
     "appname": "MCS - BizApps - Cloud for Sustainability USL",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "ref_count": 1
+  },
+  "5011132f-12d7-4327-bf50-7c522b0144dd": {
+    "appname": "MDA AppG DCS",
     "service": "entra",
     "category": "compliance",
     "severity": "info",

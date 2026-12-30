@@ -1,8 +1,8 @@
 {
   "services": {
     "entra": {
-      "total": 4601,
-      "compliance": 4513,
+      "total": 4603,
+      "compliance": 4515,
       "risky": 30,
       "malicious": 58,
       "curated_source": "entra_curated_mthcht",
@@ -26,7 +26,7 @@
     }
   },
   "totals": {
-    "compliance": 4513,
+    "compliance": 4515,
     "risky": 30,
     "malicious": 64
   },
@@ -58,7 +58,7 @@
       "schema": "AppId,AppDisplayName,AppOwnerOrganizationId,Source",
       "credit": "Merill Fernando - microsoft-info",
       "credit_url": "https://github.com/merill/microsoft-info",
-      "loaded_rows": 4473
+      "loaded_rows": 4475
     },
     {
       "id": "github_curated_seed",
@@ -92,6 +92,6 @@
       "loaded_rows": 2
     }
   ],
-  "generated": "2026-12-29T12:27:19.025066+00:00",
-  "total_apps": 4607
+  "generated": "2026-12-30T11:50:34.957755+00:00",
+  "total_apps": 4609
 }

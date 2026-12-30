@@ -1,8 +1,28 @@
 {
   "feed": "OAuthSentry catalog changelog",
-  "generated": "2026-12-28T13:00:38.306742+00:00",
+  "generated": "2026-12-30T11:50:35.243742+00:00",
   "count": 200,
   "entries": [
+    {
+      "kind": "added",
+      "ts": "2026-12-30T11:50:35.243742+00:00",
+      "appid": "5011132f-12d7-4327-bf50-7c522b0144dd",
+      "service": "entra",
+      "appname": "MDA AppG DCS",
+      "category": "compliance",
+      "severity": "info",
+      "summary": "Added to compliance (info)"
+    },
+    {
+      "kind": "added",
+      "ts": "2026-12-30T11:50:35.243742+00:00",
+      "appid": "66fa38d6-2d22-4532-b064-a0b0e39656f8",
+      "service": "entra",
+      "appname": "Intune Update Service",
+      "category": "compliance",
+      "severity": "info",
+      "summary": "Added to compliance (info)"
+    },
     {
       "kind": "added",
       "ts": "2026-12-28T13:00:38.306742+00:00",
@@ -1979,26 +1999,6 @@
       "appid": "07a4098c-3f2d-427f-bfe2-5889ed75dd7b",
       "service": "entra",
       "appname": "Privacy Management - Subject Rights Request (1)_2",
-      "category": "compliance",
-      "severity": "info",
-      "summary": "Added to compliance (info)"
-    },
-    {
-      "kind": "added",
-      "ts": "2026-04-28T16:33:38.232651+00:00",
-      "appid": "07a9f89c-6407-4594-9d56-621d5f1e358b",
-      "service": "entra",
-      "appname": "NXP Semiconductros FIDO2 Conformance Testing CTAP2 Authenticator",
-      "category": "compliance",
-      "severity": "info",
-      "summary": "Added to compliance (info)"
-    },
-    {
-      "kind": "added",
-      "ts": "2026-04-28T16:33:38.232651+00:00",
-      "appid": "07f995eb-fc67-4522-ad66-2b8ca8ea3efd",
-      "service": "entra",
-      "appname": "RecordsManagement.Read.All - Delegated",
       "category": "compliance",
       "severity": "info",
       "summary": "Added to compliance (info)"

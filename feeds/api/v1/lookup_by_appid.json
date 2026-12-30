@@ -21633,6 +21633,18 @@
     ],
     "slug": "7e9f2fca-0cd8-4a6c-a1a0-7ffe48aec7c6"
   },
+  "66fa38d6-2d22-4532-b064-a0b0e39656f8": {
+    "appid": "66fa38d6-2d22-4532-b064-a0b0e39656f8",
+    "appname": "Intune Update Service",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "comment": "Microsoft first-party app (owner tenant f8cdef31-a31e-4b4a-93e4-5f571e91255a; via merill/microsoft-info, source=Graph)",
+    "references": [
+      "https://github.com/merill/microsoft-info"
+    ],
+    "slug": "66fa38d6-2d22-4532-b064-a0b0e39656f8"
+  },
   "2dc63b8a-df3d-448f-b683-8655877c9360": {
     "appid": "2dc63b8a-df3d-448f-b683-8655877c9360",
     "appname": "INTUNE_1",
@@ -23784,6 +23796,18 @@
       "https://github.com/merill/microsoft-info"
     ],
     "slug": "c46c42af-d654-4385-8c85-29a84f3dfb22"
+  },
+  "5011132f-12d7-4327-bf50-7c522b0144dd": {
+    "appid": "5011132f-12d7-4327-bf50-7c522b0144dd",
+    "appname": "MDA AppG DCS",
+    "service": "entra",
+    "category": "compliance",
+    "severity": "info",
+    "comment": "Microsoft first-party app (owner tenant f8cdef31-a31e-4b4a-93e4-5f571e91255a; via merill/microsoft-info, source=Graph)",
+    "references": [
+      "https://github.com/merill/microsoft-info"
+    ],
+    "slug": "5011132f-12d7-4327-bf50-7c522b0144dd"
   },
   "7cb67f16-9174-4dfc-989a-0d02aed8d3c3": {
     "appid": "7cb67f16-9174-4dfc-989a-0d02aed8d3c3",
